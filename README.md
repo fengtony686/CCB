@@ -6,6 +6,19 @@ AAAI 2023
 [Shi Feng](https://fengshi.link/), [Wei Chen](https://www.microsoft.com/en-us/research/people/weic/)          
 [[ArXiv Version](https://arxiv.org/abs/2206.01995)]
 
+## Simulation protocol
+
+For new runs, each of 20 groups averages 30 independent simulations.
+The plot shows the average over those groups. Approximate pointwise
+95% intervals use 1.96 times the sample standard deviation of the
+20 means divided by sqrt(20). Each method has its own random stream.
+Use e.g. `python main.py --G1 --seed 0` to specify the starting seed.
+
+The [earlier script](https://github.com/fengtony686/CCB/blob/a5c9d1dce3f17db271f2f22e0f431f10ca65de07/main.py)
+overwrote each group's intermediate runs and divided the standard deviation
+by the group count. This update corrects both operations. Archived plots
+remain unchanged and have not been regenerated with this revision.
+
 ## Usage
 $G_1,G_2,\cdots,G_4$ are parallel binary linear models. $G_1$ and $G_2$ are shown as below:
 <center>
